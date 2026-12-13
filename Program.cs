@@ -7,9 +7,15 @@ namespace Pra8
         static void Main(string[] args)
         {
             Person p = new Person();
-            p.Name = "Иван";
+            p.Name = "Петр";
             p.Age = 20;
             p.PrintInfo();
+
+            Triangle t = new Triangle();
+            t.ASide = 3;
+            t.BSide = 4;
+            t.CSide = 5;
+            t.CalculateArea();
         }
     }
 }

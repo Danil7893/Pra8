@@ -7,7 +7,7 @@ namespace Pra8
         static void Main(string[] args)
         {
             Person p = new Person();
-            p.Name = "Иван";
+            p.Name = "Петр";
             p.Age = 20;
             p.PrintInfo();
 
